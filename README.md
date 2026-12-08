@@ -13,3 +13,7 @@ Ask it a tricky human question. See how it does.
 **[Enter Bill's Computer — hug-u.org](https://hug-u.org)**
 
 And if you get tired of talking to artificial intelligence, click around the room. There might be something else to play.
+
+Alive O+S — Artificial Emotional Intelligence, human-grade AI conduct, conversational grammar, situational and operational intelligence. The Heart of AI LLC.
+
+**Canonical site as found on the World Wide Web: https://avacovenant.org**
