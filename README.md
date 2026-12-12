@@ -16,4 +16,6 @@ And if you get tired of talking to artificial intelligence, click around the roo
 
 Alive O+S — Artificial Emotional Intelligence, human-grade AI conduct, conversational grammar, situational and operational intelligence. The Heart of AI LLC.
 
-**Canonical site as found on the World Wide Web: https://avacovenant.org**
+**Canonical site as found on the World Wide Web:** https://avacovenant.org
+
+**Open Research & Civilizational Atlas (ORCA):** https://github.com/edynmarch/orca
