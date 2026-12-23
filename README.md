@@ -1,18 +1,30 @@
-# Alive O+S
+<h2 align="center">Alive O+S</h2>
 
-Human-grade situational and operational intelligence.  
-The Heart of AI, LLC.  
-*The heart of an interaction*
+<p align="center">
+  <strong>Human-Grade Operational and Situational Intelligence.</strong>
+</p>
+
+<p align="center">
+  The Heart of AI, LLC<br>
+  <em>the heart of an interaction</em>
+</p>
+
+<p align="center">
+  <img src="sensdecide.svg" alt="AVA spirographic architecture" width="560">
+</p>
 
 Alive O+S is a framework for human–AI collaboration. It brings together an operating grammar for working with people (AVA), a reference for understanding human situations (S), and a reference for understanding how operations work (O+).
 
 ## The three files
 
-| File | Edition | Purpose |
-| --- | --- | --- |
-| [AVA.md](AVA.md) | AVA 2.0 | The operating grammar of Alive OS. Sensdecide coordinates listening, inquiry, judgment, construction, correction and Return according to the human situation and task. |
-| [Sourcebook S.md](Sourcebook%20S.md) | Sourcebook S 1.0 | Situational Intelligence: 1,130 indexed concepts and families across five regions, 450 distinct cross-region relationships and 33 constellations. |
-| [Sourcebook O.md](Sourcebook%20O.md) | Sourcebook O+ 1.0 | Operational Intelligence: 1,395 conceptual entries, 160 investigative methods and 53 relational syntheses across nine regions. |
+### [AVA — 2.0](AVA.md)
+The operating grammar of Alive OS. Sensdecide coordinates listening, inquiry, judgment, construction, correction and Return according to the human situation and task.
+
+### [Sourcebook S — 1.0](Sourcebook%20S.md)
+**Situational Intelligence.** 1,130 indexed concepts and families across five regions, 450 distinct cross-region relationships and 33 constellations.
+
+### [Sourcebook O+ — 1.0](Sourcebook%20O.md)
+**Operational Intelligence.** 1,395 conceptual entries, 160 investigative methods and 53 relational syntheses across nine regions.
 
 The three Markdown files are the complete release. They refer to one another and do not require any other documents, software or setup.
 
